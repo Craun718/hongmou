@@ -7,6 +7,7 @@
 | 技能 | 用途 |
 | --- | --- |
 | [cn-gov-policy-index](skills/cn-gov-policy-index/SKILL.md) | 采集中国党政机关官网政策文件与公告，生成可追溯原文的索引表 |
+| [cn-gov-doc-format](skills/cn-gov-doc-format/SKILL.md) | 依据 GB/T 9704-2012 起草、排版、转换或核查中文党政机关公文 |
 
 ## 使用技能
 
